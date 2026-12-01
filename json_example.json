@@ -1,0 +1,11 @@
+{
+  "name": "Ann",
+  "age": 30,
+  "is_student": false,
+  "courses": ["Python", "QA", "API"],
+  "address": {
+    "city": "HN",
+    "zip": "852963"
+  },
+  "pet": null
+}
